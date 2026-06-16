@@ -11,7 +11,8 @@
 | `build_digest_monthly.js` | 按自然月生成「文献进展更新 2026.M.docx」汇总（每病一表，Q1 加粗、基础浅黄底，含 DOI 外链与「添加/不添加」列）。 |
 | `build_digest_2026_1.js` | 生成 1 月**完整版**（试点病种标「✓ 已写入」存档 + 新增病种待勾选）。 |
 | `build_digest.js` | 旧版 1 月汇总生成器（已被 `build_digest_2026_1.js` 取代，保留备查）。 |
-| `writeback.py` | 把汇总中标「添加」的条目按疾病标题文本锚点微创写回 `NOTES 目录版.docx`（仅替换 `word/document.xml`，其余 zip 条目原样拷贝）。默认 DRY RUN，加 `--write` 才写入。 |
+| `writeback2.py` | **（推荐）按小节写回**：把标「添加」的条目分散插入该疾病的「病因/诊断/治疗/预后」等小节，每条 1–2 句总结 + 发表年月日 + 更新日期；用居中双语标题切分疾病节，无对应小节则放标题下小块。默认 DRY RUN，`--write` 写入（先校验 XML；写前请自行备份）。 |
+| `writeback.py` | （旧版）把整块【文献进展】插在疾病标题之后；已被 `writeback2.py` 取代，保留备查。 |
 | `peek.py` | 解析 PubMed 返回的 JSON，压缩成 `PMID｜期刊｜日期｜类型 + 标题 + DOI + 摘要` 精简记录。 |
 
 ## 用法
@@ -22,8 +23,8 @@ python list_toc.py                            # 列出目录全部条目
 node build_digest_monthly.js 2026-02 2026-03  # 生成指定月份的汇总
 node build_digest_2026_1.js                   # 生成 1 月完整版
 python peek.py result.json 120                # 解析 PubMed JSON（摘要截断 120 字）
-python writeback.py                           # DRY RUN：仅定位各疾病标题
-python writeback.py --write                   # 实际写回原文件
+python writeback2.py                          # DRY RUN：预览每条落到哪个病/哪个小节
+python writeback2.py --write                  # 按小节写回原文件（先校验 XML）
 ```
 
 ## 路径配置
