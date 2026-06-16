@@ -1,0 +1,15 @@
+{
+  "name": "peds-lit-update",
+  "version": "1.0.0",
+  "description": "小儿外科笔记的每月 PubMed 文献进展更新工具：检索筛选 → 生成月度 WORD 汇总 → 写回原始 .docx 笔记。",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "scripts": {
+    "digest:month": "node build_digest_monthly.js",
+    "digest:jan": "node build_digest_2026_1.js"
+  },
+  "dependencies": {
+    "docx": "^9.7.1"
+  }
+}

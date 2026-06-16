@@ -1,0 +1,17 @@
+# 依赖（用 npm install 还原）
+node_modules/
+
+# 数据，不入库：笔记原文件与生成的月度汇总
+*.docx
+*.tmp
+
+# writeback 临时工作目录
+_wb/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
