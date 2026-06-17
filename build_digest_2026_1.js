@@ -18,10 +18,9 @@ const pilot = [
     {pt:"[基础] FDX1 介导的“铜死亡”在牛磺胆酸促铜蓄积下加重胆汁淤积性肝损伤，为发病机制提供新视角。", j:"Cell Death Discov（JCR Q1）", doi:"10.1038/s41420-025-02861-7"},
   ]},
   { name: "先天性巨结肠 Hirschsprung disease (HD)", items: [
-    {pt:"可行性研究：荧光共聚焦显微镜可快速判断肠壁有无神经节细胞，为巨结肠术中/病理诊断提供新手段。", j:"J Pediatr Surg（JCR Q1）", doi:"10.1016/j.jpedsurg.2026.162973"},
-    {pt:"单中心回顾(高量转诊中心)：报告全结肠型巨结肠 Swenson 回肠肛管拖出术的早期功能结局，为该型术式选择补充证据。", j:"J Pediatr Surg（JCR Q1）", doi:"10.1016/j.jpedsurg.2026.162947"},
+    {pt:"可行性研究：荧光共聚焦显微镜可快速判断肠壁有无神经节细胞，为巨结肠术中/病理诊断提供新手段。", j:"J Pediatr Surg（JCR Q2）", doi:"10.1016/j.jpedsurg.2026.162973"},
+    {pt:"单中心回顾(高量转诊中心)：报告全结肠型巨结肠 Swenson 回肠肛管拖出术的早期功能结局，为该型术式选择补充证据。", j:"J Pediatr Surg（JCR Q2）", doi:"10.1016/j.jpedsurg.2026.162947"},
     {pt:"比较研究：评估经肛 Swenson 式 vs 直肠内拖出术对巨结肠相关小肠结肠炎(HAEC)风险的影响。", j:"PLoS One（JCR Q2）", doi:"10.1371/journal.pone.0340813"},
-    {pt:"[基础] 遗传研究：Xq28 区变异是巨结肠的男性特异易感因素，或可解释短段型的男性高发。", j:"J Surg Res（JCR Q2）", doi:"10.1016/j.jss.2025.12.017"},
   ]},
   { name: "肠闭锁 intestinal atresia (IA)", items: [
     {pt:"芬兰全国登记(1987–2019)：报告肠闭锁患病率/合并畸形/生存(空回肠88%、结肠94%)；母亲胰岛素及丙酸衍生物用药或为危险因素。", j:"Acta Paediatr（JCR Q2）", doi:"10.1111/apa.70450"},
@@ -35,7 +34,7 @@ const pilot = [
     {pt:"[基础] YAP1 增强肾上腺素能型 NB 细胞的间充质型基因表达，参与表型可塑性与复发相关耐药。", j:"Cancers（JCR Q2）", doi:"10.3390/cancers18030383"},
   ]},
   { name: "肛门直肠畸形 anorectal malformation (ARM)", items: [
-    {pt:"回顾性研究(肠道管理项目)：约半数患儿可在随访中由灌肠降级为口服泻药，并识别成功降级的预测因素(队列中 ARM 占比小)。", j:"J Pediatr Surg（JCR Q1）", doi:"10.1016/j.jpedsurg.2026.162952"},
+    {pt:"回顾性研究(肠道管理项目)：约半数患儿可在随访中由灌肠降级为口服泻药，并识别成功降级的预测因素(队列中 ARM 占比小)。", j:"J Pediatr Surg（JCR Q2）", doi:"10.1016/j.jpedsurg.2026.162952"},
   ]},
 ];
 
@@ -45,23 +44,23 @@ const fresh = [
     {pt:"回顾性开发并验证基于腹部平片的深度学习模型，早期诊断新生儿 NEC 的效能优于专家阅片。", j:"Eur Radiol（JCR Q1）", t:"诊断/AI", doi:"10.1007/s00330-025-12264-y", pmid:"41528473"},
   ]},
   { name: "先天性膈疝 congenital diaphragmatic hernia (CDH)", items: [
-    {pt:"系统综述+Meta：比较大缺损 CDH 的补片修补与自体肌瓣修补的结局，为术式选择提供证据。", j:"J Pediatr Surg（JCR Q1）", t:"SR+MA·手术", doi:"10.1016/j.jpedsurg.2026.162919", pmid:"41539378"},
-    {pt:"Meta：汇总 CDH 修补术后儿童生活质量(家长/患儿报告)，提示部分维度受损、需长期随访。", j:"J Pediatr Surg（JCR Q1）", t:"SR+MA·预后", doi:"10.1016/j.jpedsurg.2026.162961", pmid:"41617074"},
+    {pt:"系统综述+Meta：比较大缺损 CDH 的补片修补与自体肌瓣修补的结局，为术式选择提供证据。", j:"J Pediatr Surg（JCR Q2）", t:"SR+MA·手术", doi:"10.1016/j.jpedsurg.2026.162919", pmid:"41539378"},
+    {pt:"Meta：汇总 CDH 修补术后儿童生活质量(家长/患儿报告)，提示部分维度受损、需长期随访。", j:"J Pediatr Surg（JCR Q2）", t:"SR+MA·预后", doi:"10.1016/j.jpedsurg.2026.162961", pmid:"41617074"},
   ]},
   { name: "食道闭锁与食管气管瘘 esophageal atresia / tracheoesophageal fistula (EA/TEF)", items: [
-    {pt:"系统综述+Meta：比较 EA-TEF 修补术中保留 vs 结扎奇静脉的结局差异。", j:"J Pediatr Surg（JCR Q1）", t:"SR+MA·手术", doi:"10.1016/j.jpedsurg.2026.162929", pmid:"41544813"},
+    {pt:"系统综述+Meta：比较 EA-TEF 修补术中保留 vs 结扎奇静脉的结局差异。", j:"J Pediatr Surg（JCR Q2）", t:"SR+MA·手术", doi:"10.1016/j.jpedsurg.2026.162929", pmid:"41544813"},
     {pt:"多中心(家长报告)：食道闭锁患儿喂养困难常见，识别其患病率与危险因素。", j:"J Pediatr Gastroenterol Nutr（JCR Q1）", t:"多中心·结局", doi:"10.1002/jpn3.70339", pmid:"41536254"},
-    {pt:"多中心：基于质量指标再分析土耳其食道闭锁登记(TEAR)，评估诊疗质量并识别改进点。", j:"J Pediatr Surg（JCR Q1）", t:"多中心·质控", doi:"10.1016/j.jpedsurg.2026.162935", pmid:"41580274"},
+    {pt:"多中心：基于质量指标再分析土耳其食道闭锁登记(TEAR)，评估诊疗质量并识别改进点。", j:"J Pediatr Surg（JCR Q2）", t:"多中心·质控", doi:"10.1016/j.jpedsurg.2026.162935", pmid:"41580274"},
   ]},
   { name: "急性阑尾炎 acute appendicitis (AP)", items: [
     {pt:"Meta：重新评估儿童单纯性阑尾炎的非手术治疗(NOM)，提示对部分患儿可行但有复发风险。", j:"JAMA Pediatr（JCR Q1）", t:"SR+MA·治疗", doi:"10.1001/jamapediatrics.2025.4091", pmid:"41046476"},
     {pt:"Meta：评估复杂性小儿阑尾炎术后出院口服家庭抗生素的疗效与安全性。", j:"World J Pediatr（JCR Q1）", t:"SR+MA·治疗", doi:"10.1007/s12519-025-01008-z", pmid:"41591702"},
   ]},
   { name: "便秘 constipation", items: [
-    {pt:"Meta：评估小儿功能性便秘非药物治疗的有效性与安全性。", j:"BMJ Paediatr Open（JCR Q2）", t:"SR+MA·治疗", doi:"10.1136/bmjpo-2025-004235", pmid:"41605533"},
+    {pt:"Meta：评估小儿功能性便秘非药物治疗的有效性与安全性。", j:"BMJ Paediatr Open（JCR Q1）", t:"SR+MA·治疗", doi:"10.1136/bmjpo-2025-004235", pmid:"41605533"},
   ]},
   { name: "慢性假性肠梗阻 chronic intestinal pseudo-obstruction (CIPO)", items: [
-    {pt:"影像综述：系统梳理巨膀胱-小结肠-肠蠕动不良综合征(MMIHS)新生儿期前后的影像表现。", j:"Pediatr Radiol（JCR Q2）", t:"影像综述·诊断", doi:"10.1007/s00247-026-06526-0", pmid:"41591435"},
+    {pt:"影像综述：系统梳理巨膀胱-小结肠-肠蠕动不良综合征(MMIHS)新生儿期前后的影像表现。", j:"Pediatr Radiol（JCR Q1）", t:"影像综述·诊断", doi:"10.1007/s00247-026-06526-0", pmid:"41591435"},
     {pt:"[基础] 探讨肠道菌群在慢性肠假性梗阻(CIPO)中的作用，并提出粪菌移植(FMT)作为治疗方向。", j:"Gut Microbes（JCR Q1）", t:"基础/转化", doi:"10.1080/19490976.2025.2610597", pmid:"41503704"},
   ]},
   { name: "胰母细胞瘤 pancreatoblastoma (PBL)", items: [
@@ -104,7 +103,7 @@ const children=[];
 children.push(new Paragraph({alignment:AlignmentType.CENTER,spacing:{after:80},
   children:[new TextRun({text:"小儿外科文献进展更新 · 2026年1月",bold:true,size:32,color:BLUE})]}));
 children.push(new Paragraph({alignment:AlignmentType.CENTER,spacing:{after:40},
-  children:[new TextRun({text:"来源 PubMed｜JCR Q1+Q2（据 2025JCRIF/2024 JIF）、排除 Case Report 与政策性、重临床｜要点=方法+结论",size:18,color:GREY})]}));
+  children:[new TextRun({text:"来源 PubMed｜JCR Q1+Q2（据 JCR2025/2025 JIF）、排除 Case Report 与政策性、重临床｜要点=方法+结论",size:18,color:GREY})]}));
 children.push(new Paragraph({alignment:AlignmentType.CENTER,spacing:{after:180},
   children:[new TextRun({text:"试点 5 病已写入 NOTES（存档、无需勾选）；新增病种的 1 月条目待勾选",italics:true,size:18,color:GREY})]}));
 
